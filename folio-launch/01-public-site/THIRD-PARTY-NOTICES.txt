@@ -1,0 +1,1 @@
+Folio public preview includes React, React DOM and Scheduler (MIT), Roboto (SIL Open Font License), Devicon marks (MIT) and GitHub Octicons (MIT). Their full license texts are in assets/. Vendor trademarks remain with their owners. Project-specific material follows the adopted project license; this attribution notice does not grant additional rights.

@@ -1,0 +1,13 @@
+{
+  "productName": "Folio",
+  "contactEmail": "support@fullecloud.com",
+  "publicOrigin": "https://femymellwin.github.io",
+  "basePath": "/folio/",
+  "repositoryUrl": "https://github.com/femymellwin/folio",
+  "releaseStatus": "approved",
+  "licenseMode": "restricted-free-use",
+  "applicationUrl": null,
+  "creatorDisplayName": "Independently developed",
+  "editionStatus": "Free community use",
+  "analyticsEnabled": false
+}

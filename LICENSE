@@ -1,0 +1,61 @@
+# Folio Community Use License — version 0.1
+
+Copyright © 2026 femymellwin, for original Folio material they own. Other contributors retain copyright in their contributions. Third-party material remains under its own license.
+
+## 1. Scope
+
+“Software” means the Folio code and accompanying project documentation distributed with this license. “Maintainer” means the controller of https://github.com/femymellwin/folio. “You” includes an individual or organization exercising the permissions below. Each copyright holder grants permission only for rights they hold in their material.
+
+## 2. Free permitted use
+
+Subject to these terms, each copyright holder grants you a worldwide, nonexclusive, royalty-free permission to obtain, run, reproduce and modify their included material for:
+
+- Personal use, learning, research and evaluation.
+- An organization's own internal operations, including internal use by a commercial business and its authorized personnel or contractors acting for that organization.
+- Studying the code, reporting issues and proposing improvements to Folio.
+- Creating private or public source forks and sharing modifications under this same license, with notices preserved and changes identified.
+
+You may operate an internal Folio instance for your own organization's authorized users. Use of Folio does not itself transfer ownership in your data or grant access to third-party work systems.
+
+## 3. Uses requiring separate written permission
+
+The permissions above do not include:
+
+- Selling, renting, sublicensing for a fee, or otherwise charging others for the Software itself or a modified version.
+- Offering the Software or a substantial derivative as a hosted service to third parties outside the operator's own organization, whether the service is charged for or free.
+- Distributing or operating a rebranded commercial product based substantially on the Software.
+- Removing copyright, license or required third-party notices, or claiming that another person's contribution is your own original work.
+
+Contact support@fullecloud.com to discuss a separate permission. A separate commercial license can cover only material for which the grantor has the necessary rights; it does not automatically override another contributor's rights.
+
+## 4. Copies, forks and contributions
+
+Keep this license and the applicable copyright/third-party notices with substantial copies and source forks. Identify material modifications. Source forks and shared changes must remain under these terms unless all necessary rights holders authorize other terms.
+
+Submitting a contribution for inclusion in Folio means you offer your contribution under this license and represent that you have the right to do so. A contribution does not assign its copyright, give its author equity, or automatically grant maintainer or release access. Any different contribution arrangement must be separately agreed in writing.
+
+Nothing here removes the viewing, copying or forking permissions required by the platform terms where a copyright holder publishes the Software, or restricts rights that applicable law does not allow a license to restrict.
+
+## 5. Ownership and brand
+
+Copyright remains with the respective rights holders. Repository administration, merge decisions and release management are controlled by the Maintainer. These permissions do not transfer equity, exclusivity or ownership in the whole project.
+
+No trademark license or right to imply endorsement is granted. You may truthfully identify the original project and your modifications. Provider names and marks belong to their respective owners. This license does not establish trademark registration or exclusive rights to the name “Folio.”
+
+## 6. Duration and noncompliance
+
+For a version received under this license, the permissions continue while you comply. Copyright holders do not revoke compliant permissions merely because later versions use different terms. Permissions for noncompliant use end when you breach these terms; they are reinstated if the breach is cured within 30 days after you first receive written notice, unless the relevant rights holder agrees otherwise. Termination does not remove obligations already incurred or rights in independently licensed third-party material.
+
+## 7. No warranty; limitation of liability
+
+The Software is supplied “as is,” without warranties of merchantability, fitness for a particular purpose, noninfringement, availability or security, to the extent permitted by law. You are responsible for your deployment, backups, authorization to connect work systems and compliance with provider terms.
+
+To the extent permitted by law, no copyright holder or contributor is liable for indirect, incidental, special or consequential damages, lost profits or lost data arising from the Software. Nothing excludes liability or rights that cannot lawfully be excluded.
+
+## 8. Third-party material and applicable law
+
+Third-party dependencies, fonts, icons and other separately licensed material keep their own licenses, which take precedence for that material. This license does not relicense them or limit permissions they independently grant.
+
+This license is intended to be interpreted under the laws of India, subject to mandatory applicable law and the jurisdiction of courts competent to hear the matter. An invalid provision is limited or severed to the extent necessary without invalidating the remaining terms.
+
+This is a **source-available, restricted-use license**, not an OSI-approved open-source license.

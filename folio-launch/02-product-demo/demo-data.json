@@ -1,0 +1,5293 @@
+{
+  "now": "2026-06-17T09:30:00.000Z",
+  "all": [
+    {
+      "id": "fiction-101",
+      "key": "ORBIT-101",
+      "source": "jira",
+      "summary": "Make the welcome checklist keyboard accessible",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "High",
+      "type": "Bug",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "fiction-102",
+      "key": "CEDAR-102",
+      "source": "ado",
+      "summary": "Keep saved filters after the page reloads",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 7200,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 102,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/102",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-103",
+      "key": "beacon#103",
+      "source": "github",
+      "summary": "Clarify empty states in the activity feed",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 10800,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 103,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In progress",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-104",
+      "key": "ORBIT-104",
+      "source": "jira",
+      "summary": "Add delivery status to the release checklist",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-18",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add delivery status to the release checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "fiction-105",
+      "key": "CEDAR-105",
+      "source": "ado",
+      "summary": "Improve table loading feedback",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-28T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Improve table loading feedback.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 18000,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 105,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/105",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-106",
+      "key": "beacon#106",
+      "source": "github",
+      "summary": "Review mobile navigation spacing",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Low",
+      "type": "Bug",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-27T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-20",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Review mobile navigation spacing.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 3600,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 106,
+        "kind": "issue",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In progress",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-107",
+      "key": "ORBIT-107",
+      "source": "jira",
+      "summary": "Make invite links easier to understand",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-26T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Make invite links easier to understand.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "fiction-108",
+      "key": "CEDAR-108",
+      "source": "ado",
+      "summary": "Add timezone labels to scheduled reminders",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-25T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add timezone labels to scheduled reminders.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 10800,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 108,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/108",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-109",
+      "key": "beacon#109",
+      "source": "github",
+      "summary": "Speed up the project search results",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-24T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Speed up the project search results.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 14400,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 109,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "Blocked",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-110",
+      "key": "ORBIT-110",
+      "source": "jira",
+      "summary": "Show validation next to each form field",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-23T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Show validation next to each form field.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 18000
+    },
+    {
+      "id": "fiction-111",
+      "key": "CEDAR-111",
+      "source": "ado",
+      "summary": "Update the help links in settings",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Low",
+      "type": "Bug",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-22T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Update the help links in settings.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 3600,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 111,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/111",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-112",
+      "key": "beacon#112",
+      "source": "github",
+      "summary": "Prevent duplicate reminder notifications",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-21T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-18",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Prevent duplicate reminder notifications.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 7200,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 112,
+        "kind": "issue",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In review",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-113",
+      "key": "ORBIT-113",
+      "source": "jira",
+      "summary": "Complete the profile preferences page",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Complete the profile preferences page.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "fiction-114",
+      "key": "CEDAR-114",
+      "source": "ado",
+      "summary": "Add an owner to unassigned follow-ups",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": null,
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-20",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add an owner to unassigned follow-ups.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 14400,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 114,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/114",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-115",
+      "key": "beacon#115",
+      "source": "github",
+      "summary": "Improve error messages for file uploads",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Improve error messages for file uploads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 18000,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 115,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In progress",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-116",
+      "key": "ORBIT-116",
+      "source": "jira",
+      "summary": "Keep the selected sprint when returning to the board",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Low",
+      "type": "Bug",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Keep the selected sprint when returning to the board.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "fiction-117",
+      "key": "CEDAR-117",
+      "source": "ado",
+      "summary": "Review focus states across all controls",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-28T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Review focus states across all controls.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 7200,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 117,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/117",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-118",
+      "key": "beacon#118",
+      "source": "github",
+      "summary": "Summarize changes in the release notes",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-27T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Summarize changes in the release notes.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 10800,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 118,
+        "kind": "issue",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In progress",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-119",
+      "key": "ORBIT-119",
+      "source": "jira",
+      "summary": "Add regression coverage for saved views",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-26T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add regression coverage for saved views.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "fiction-120",
+      "key": "CEDAR-120",
+      "source": "ado",
+      "summary": "Document the first-run setup steps",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-25T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-18",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Document the first-run setup steps.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 18000,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 120,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/120",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-121",
+      "key": "beacon#121",
+      "source": "github",
+      "summary": "Improve the export progress indicator",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "Low",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-24T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Improve the export progress indicator.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 3600,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 121,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "To do",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-122",
+      "key": "ORBIT-122",
+      "source": "jira",
+      "summary": "Test the small-screen issue reader",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-23T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-20",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Test the small-screen issue reader.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "fiction-123",
+      "key": "CEDAR-123",
+      "source": "ado",
+      "summary": "Review the sprint handover checklist",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-22T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Review the sprint handover checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 10800,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 123,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/123",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-124",
+      "key": "beacon#124",
+      "source": "github",
+      "summary": "Confirm acceptance criteria for the next release",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-21T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Confirm acceptance criteria for the next release.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 14400,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 124,
+        "kind": "issue",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In review",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-125",
+      "key": "ORBIT-125",
+      "source": "jira",
+      "summary": "Publish the updated component guidelines",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-16T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Publish the updated component guidelines.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 18000
+    },
+    {
+      "id": "fiction-126",
+      "key": "CEDAR-126",
+      "source": "ado",
+      "summary": "Complete the search results pagination",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "Low",
+      "type": "Bug",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-15T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Complete the search results pagination.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 3600,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 126,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/126",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-127",
+      "key": "beacon#127",
+      "source": "github",
+      "summary": "Add tests for the navigation shortcuts",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-14T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add tests for the navigation shortcuts.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 7200,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 127,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "Done",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-128",
+      "key": "ORBIT-128",
+      "source": "jira",
+      "summary": "Review the reminder delivery window",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-16T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Review the reminder delivery window.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "fiction-129",
+      "key": "CEDAR-129",
+      "source": "ado",
+      "summary": "Complete the team settings layout",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-28T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-15T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Complete the team settings layout.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 14400,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 129,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/129",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-130",
+      "key": "beacon#130",
+      "source": "github",
+      "summary": "Verify the project status summary",
+      "status": "Done",
+      "statusId": "Done",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Sam Rivera",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-27T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": "2026-06-14T09:30:00.000Z",
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Verify the project status summary.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": "Done",
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 0,
+      "spentSeconds": 18000,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 130,
+        "kind": "issue",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "Done",
+          "Sprint": "Summer sprint"
+        }
+      }
+    }
+  ],
+  "personal": [
+    {
+      "id": "fiction-101",
+      "key": "ORBIT-101",
+      "source": "jira",
+      "summary": "Make the welcome checklist keyboard accessible",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "High",
+      "type": "Bug",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "fiction-102",
+      "key": "CEDAR-102",
+      "source": "ado",
+      "summary": "Keep saved filters after the page reloads",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 7200,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 102,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/102",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-103",
+      "key": "beacon#103",
+      "source": "github",
+      "summary": "Clarify empty states in the activity feed",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 10800,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 103,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "In progress",
+          "Sprint": "Summer sprint"
+        }
+      }
+    },
+    {
+      "id": "fiction-119",
+      "key": "ORBIT-119",
+      "source": "jira",
+      "summary": "Add regression coverage for saved views",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-26T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add regression coverage for saved views.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "fiction-120",
+      "key": "CEDAR-120",
+      "source": "ado",
+      "summary": "Document the first-run setup steps",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-25T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-18",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Document the first-run setup steps.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 18000,
+      "ado": {
+        "org": "folio-demo",
+        "project": "Cedar Mobile",
+        "id": 120,
+        "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/120",
+        "iteration": "Summer sprint",
+        "area": "Cedar Mobile"
+      }
+    },
+    {
+      "id": "fiction-121",
+      "key": "beacon#121",
+      "source": "github",
+      "summary": "Improve the export progress indicator",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "Low",
+      "type": "Pull request",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-24T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Improve the export progress indicator.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 3600,
+      "github": {
+        "owner": "folio-example-org",
+        "repo": "beacon-demo",
+        "number": 121,
+        "kind": "pull",
+        "projectNumber": 3,
+        "fields": {
+          "Status": "To do",
+          "Sprint": "Summer sprint"
+        }
+      }
+    }
+  ],
+  "data": {
+    "mode": "sample",
+    "site": "https://jira.folio-demo.invalid",
+    "email": "jordan@folio-demo.invalid",
+    "fetchedAt": "2026-06-17T09:30:00.000Z",
+    "user": {
+      "displayName": "Jordan Avery",
+      "accountId": null
+    },
+    "issues": [
+      {
+        "id": "fiction-101",
+        "key": "ORBIT-101",
+        "source": "jira",
+        "summary": "Make the welcome checklist keyboard accessible",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "High",
+        "type": "Bug",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 3600
+      },
+      {
+        "id": "fiction-102",
+        "key": "CEDAR-102",
+        "source": "ado",
+        "summary": "Keep saved filters after the page reloads",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 7200,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 102,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/102",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-103",
+        "key": "beacon#103",
+        "source": "github",
+        "summary": "Clarify empty states in the activity feed",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 10800,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 103,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-119",
+        "key": "ORBIT-119",
+        "source": "jira",
+        "summary": "Add regression coverage for saved views",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-26T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add regression coverage for saved views.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 14400
+      },
+      {
+        "id": "fiction-120",
+        "key": "CEDAR-120",
+        "source": "ado",
+        "summary": "Document the first-run setup steps",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-25T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Document the first-run setup steps.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 18000,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 120,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/120",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-121",
+        "key": "beacon#121",
+        "source": "github",
+        "summary": "Improve the export progress indicator",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Low",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-24T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve the export progress indicator.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 3600,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 121,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "To do",
+            "Sprint": "Summer sprint"
+          }
+        }
+      }
+    ],
+    "waiting": [],
+    "watching": [],
+    "shipped": [],
+    "library": [
+      {
+        "id": "fiction-101",
+        "key": "ORBIT-101",
+        "source": "jira",
+        "summary": "Make the welcome checklist keyboard accessible",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "High",
+        "type": "Bug",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 3600
+      },
+      {
+        "id": "fiction-102",
+        "key": "CEDAR-102",
+        "source": "ado",
+        "summary": "Keep saved filters after the page reloads",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 7200,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 102,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/102",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-103",
+        "key": "beacon#103",
+        "source": "github",
+        "summary": "Clarify empty states in the activity feed",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 10800,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 103,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-104",
+        "key": "ORBIT-104",
+        "source": "jira",
+        "summary": "Add delivery status to the release checklist",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add delivery status to the release checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 14400
+      },
+      {
+        "id": "fiction-105",
+        "key": "CEDAR-105",
+        "source": "ado",
+        "summary": "Improve table loading feedback",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve table loading feedback.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 18000,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 105,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/105",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-106",
+        "key": "beacon#106",
+        "source": "github",
+        "summary": "Review mobile navigation spacing",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review mobile navigation spacing.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 3600,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 106,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-107",
+        "key": "ORBIT-107",
+        "source": "jira",
+        "summary": "Make invite links easier to understand",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-26T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Make invite links easier to understand.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 7200
+      },
+      {
+        "id": "fiction-108",
+        "key": "CEDAR-108",
+        "source": "ado",
+        "summary": "Add timezone labels to scheduled reminders",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-25T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add timezone labels to scheduled reminders.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 10800,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 108,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/108",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-109",
+        "key": "beacon#109",
+        "source": "github",
+        "summary": "Speed up the project search results",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-24T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Speed up the project search results.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 14400,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 109,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Blocked",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-110",
+        "key": "ORBIT-110",
+        "source": "jira",
+        "summary": "Show validation next to each form field",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-23T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Show validation next to each form field.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 18000
+      },
+      {
+        "id": "fiction-111",
+        "key": "CEDAR-111",
+        "source": "ado",
+        "summary": "Update the help links in settings",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-22T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Update the help links in settings.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 3600,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 111,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/111",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-112",
+        "key": "beacon#112",
+        "source": "github",
+        "summary": "Prevent duplicate reminder notifications",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-21T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Prevent duplicate reminder notifications.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 7200,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 112,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In review",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-113",
+        "key": "ORBIT-113",
+        "source": "jira",
+        "summary": "Complete the profile preferences page",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Taylor Reed",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the profile preferences page.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 10800
+      },
+      {
+        "id": "fiction-114",
+        "key": "CEDAR-114",
+        "source": "ado",
+        "summary": "Add an owner to unassigned follow-ups",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": null,
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add an owner to unassigned follow-ups.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 14400,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 114,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/114",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-115",
+        "key": "beacon#115",
+        "source": "github",
+        "summary": "Improve error messages for file uploads",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Taylor Reed",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve error messages for file uploads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 18000,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 115,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-116",
+        "key": "ORBIT-116",
+        "source": "jira",
+        "summary": "Keep the selected sprint when returning to the board",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Keep the selected sprint when returning to the board.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 3600
+      },
+      {
+        "id": "fiction-117",
+        "key": "CEDAR-117",
+        "source": "ado",
+        "summary": "Review focus states across all controls",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review focus states across all controls.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 7200,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 117,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/117",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-118",
+        "key": "beacon#118",
+        "source": "github",
+        "summary": "Summarize changes in the release notes",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Summarize changes in the release notes.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 10800,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 118,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-119",
+        "key": "ORBIT-119",
+        "source": "jira",
+        "summary": "Add regression coverage for saved views",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-26T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add regression coverage for saved views.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 14400
+      },
+      {
+        "id": "fiction-120",
+        "key": "CEDAR-120",
+        "source": "ado",
+        "summary": "Document the first-run setup steps",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-25T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Document the first-run setup steps.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 18000,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 120,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/120",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-121",
+        "key": "beacon#121",
+        "source": "github",
+        "summary": "Improve the export progress indicator",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Low",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-24T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve the export progress indicator.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 3600,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 121,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "To do",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-122",
+        "key": "ORBIT-122",
+        "source": "jira",
+        "summary": "Test the small-screen issue reader",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-23T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Test the small-screen issue reader.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 7200
+      },
+      {
+        "id": "fiction-123",
+        "key": "CEDAR-123",
+        "source": "ado",
+        "summary": "Review the sprint handover checklist",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-22T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review the sprint handover checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 10800,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 123,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/123",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-124",
+        "key": "beacon#124",
+        "source": "github",
+        "summary": "Confirm acceptance criteria for the next release",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-21T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Confirm acceptance criteria for the next release.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 14400,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 124,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In review",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-125",
+        "key": "ORBIT-125",
+        "source": "jira",
+        "summary": "Publish the updated component guidelines",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-16T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Publish the updated component guidelines.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 18000
+      },
+      {
+        "id": "fiction-126",
+        "key": "CEDAR-126",
+        "source": "ado",
+        "summary": "Complete the search results pagination",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-15T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the search results pagination.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 3600,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 126,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/126",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-127",
+        "key": "beacon#127",
+        "source": "github",
+        "summary": "Add tests for the navigation shortcuts",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-14T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add tests for the navigation shortcuts.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 7200,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 127,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Done",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-128",
+        "key": "ORBIT-128",
+        "source": "jira",
+        "summary": "Review the reminder delivery window",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-16T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review the reminder delivery window.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 10800
+      },
+      {
+        "id": "fiction-129",
+        "key": "CEDAR-129",
+        "source": "ado",
+        "summary": "Complete the team settings layout",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-15T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the team settings layout.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 14400,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 129,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/129",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-130",
+        "key": "beacon#130",
+        "source": "github",
+        "summary": "Verify the project status summary",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-14T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Verify the project status summary.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 18000,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 130,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Done",
+            "Sprint": "Summer sprint"
+          }
+        }
+      }
+    ],
+    "libraryTotal": 30,
+    "sources": {
+      "configured": [
+        "jira",
+        "ado",
+        "github"
+      ],
+      "connected": [
+        "jira",
+        "ado",
+        "github"
+      ],
+      "jira": true,
+      "ado": true,
+      "github": true,
+      "adoOrgs": [
+        "folio-demo"
+      ],
+      "githubOrg": "folio-example-org",
+      "githubOrgs": [
+        "folio-example-org"
+      ],
+      "status": [
+        {
+          "source": "jira",
+          "name": "Fictional Jira workspace",
+          "count": 2,
+          "fetchedAt": "2026-06-17T09:30:00.000Z",
+          "health": "healthy"
+        },
+        {
+          "source": "ado",
+          "name": "Fictional Azure workspace",
+          "count": 2,
+          "fetchedAt": "2026-06-17T09:30:00.000Z",
+          "health": "healthy"
+        },
+        {
+          "source": "github",
+          "name": "Fictional GitHub organization",
+          "count": 2,
+          "fetchedAt": "2026-06-17T09:30:00.000Z",
+          "health": "healthy"
+        }
+      ]
+    }
+  },
+  "sprint": {
+    "iteration": {
+      "id": "demo-sprint",
+      "name": "Summer sprint · Team Horizon",
+      "path": "Demo\\Summer sprint",
+      "start": "2026-06-10",
+      "finish": "2026-06-23",
+      "timeFrame": "current"
+    },
+    "items": [
+      {
+        "id": "fiction-101",
+        "key": "ORBIT-101",
+        "source": "jira",
+        "summary": "Make the welcome checklist keyboard accessible",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "High",
+        "type": "Bug",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 3600
+      },
+      {
+        "id": "fiction-102",
+        "key": "CEDAR-102",
+        "source": "ado",
+        "summary": "Keep saved filters after the page reloads",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 7200,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 102,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/102",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-103",
+        "key": "beacon#103",
+        "source": "github",
+        "summary": "Clarify empty states in the activity feed",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 10800,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 103,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-104",
+        "key": "ORBIT-104",
+        "source": "jira",
+        "summary": "Add delivery status to the release checklist",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add delivery status to the release checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 14400
+      },
+      {
+        "id": "fiction-105",
+        "key": "CEDAR-105",
+        "source": "ado",
+        "summary": "Improve table loading feedback",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve table loading feedback.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 18000,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 105,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/105",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-106",
+        "key": "beacon#106",
+        "source": "github",
+        "summary": "Review mobile navigation spacing",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review mobile navigation spacing.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 3600,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 106,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-107",
+        "key": "ORBIT-107",
+        "source": "jira",
+        "summary": "Make invite links easier to understand",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-26T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Make invite links easier to understand.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 7200
+      },
+      {
+        "id": "fiction-108",
+        "key": "CEDAR-108",
+        "source": "ado",
+        "summary": "Add timezone labels to scheduled reminders",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-25T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add timezone labels to scheduled reminders.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 10800,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 108,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/108",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-109",
+        "key": "beacon#109",
+        "source": "github",
+        "summary": "Speed up the project search results",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-24T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Speed up the project search results.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 14400,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 109,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Blocked",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-110",
+        "key": "ORBIT-110",
+        "source": "jira",
+        "summary": "Show validation next to each form field",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-23T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Show validation next to each form field.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 18000
+      },
+      {
+        "id": "fiction-111",
+        "key": "CEDAR-111",
+        "source": "ado",
+        "summary": "Update the help links in settings",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-22T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Update the help links in settings.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 3600,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 111,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/111",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-112",
+        "key": "beacon#112",
+        "source": "github",
+        "summary": "Prevent duplicate reminder notifications",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-21T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Prevent duplicate reminder notifications.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 7200,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 112,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In review",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-113",
+        "key": "ORBIT-113",
+        "source": "jira",
+        "summary": "Complete the profile preferences page",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Taylor Reed",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the profile preferences page.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 10800
+      },
+      {
+        "id": "fiction-114",
+        "key": "CEDAR-114",
+        "source": "ado",
+        "summary": "Add an owner to unassigned follow-ups",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": null,
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add an owner to unassigned follow-ups.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 14400,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 114,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/114",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-115",
+        "key": "beacon#115",
+        "source": "github",
+        "summary": "Improve error messages for file uploads",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Taylor Reed",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve error messages for file uploads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 18000,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 115,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-116",
+        "key": "ORBIT-116",
+        "source": "jira",
+        "summary": "Keep the selected sprint when returning to the board",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Keep the selected sprint when returning to the board.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 3600
+      },
+      {
+        "id": "fiction-117",
+        "key": "CEDAR-117",
+        "source": "ado",
+        "summary": "Review focus states across all controls",
+        "status": "Blocked",
+        "statusId": "Blocked",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "needs-review"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review focus states across all controls.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 7200,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 117,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/117",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-118",
+        "key": "beacon#118",
+        "source": "github",
+        "summary": "Summarize changes in the release notes",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Casey Quinn",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-16",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Summarize changes in the release notes.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 10800,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 118,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In progress",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-119",
+        "key": "ORBIT-119",
+        "source": "jira",
+        "summary": "Add regression coverage for saved views",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-26T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-17",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add regression coverage for saved views.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 7200,
+        "spentSeconds": 14400
+      },
+      {
+        "id": "fiction-120",
+        "key": "CEDAR-120",
+        "source": "ado",
+        "summary": "Document the first-run setup steps",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-25T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-18",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Document the first-run setup steps.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 10800,
+        "spentSeconds": 18000,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 120,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/120",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-121",
+        "key": "beacon#121",
+        "source": "github",
+        "summary": "Improve the export progress indicator",
+        "status": "To do",
+        "statusId": "To do",
+        "statusCategory": "new",
+        "priority": "Low",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Jordan Avery",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-24T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-19",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Improve the export progress indicator.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 14400,
+        "spentSeconds": 3600,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 121,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "To do",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-122",
+        "key": "ORBIT-122",
+        "source": "jira",
+        "summary": "Test the small-screen issue reader",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "High",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-23T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-20",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Test the small-screen issue reader.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 18000,
+        "spentSeconds": 7200
+      },
+      {
+        "id": "fiction-123",
+        "key": "CEDAR-123",
+        "source": "ado",
+        "summary": "Review the sprint handover checklist",
+        "status": "In progress",
+        "statusId": "In progress",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-22T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-21",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review the sprint handover checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 21600,
+        "spentSeconds": 10800,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 123,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/123",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-124",
+        "key": "beacon#124",
+        "source": "github",
+        "summary": "Confirm acceptance criteria for the next release",
+        "status": "In review",
+        "statusId": "In review",
+        "statusCategory": "indeterminate",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Morgan Blake",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-21T09:30:00.000Z",
+        "updated": "2026-06-14T09:30:00.000Z",
+        "due": "2026-06-22",
+        "resolved": null,
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Confirm acceptance criteria for the next release.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": null,
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 25200,
+        "spentSeconds": 14400,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 124,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "In review",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-125",
+        "key": "ORBIT-125",
+        "source": "jira",
+        "summary": "Publish the updated component guidelines",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-06-01T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-16T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Publish the updated component guidelines.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 18000
+      },
+      {
+        "id": "fiction-126",
+        "key": "CEDAR-126",
+        "source": "ado",
+        "summary": "Complete the search results pagination",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Low",
+        "type": "Bug",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-31T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-15T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the search results pagination.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 3600,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 126,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/126",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-127",
+        "key": "beacon#127",
+        "source": "github",
+        "summary": "Add tests for the navigation shortcuts",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "Pull request",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Riley Chen",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-30T09:30:00.000Z",
+        "updated": "2026-06-15T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-14T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Add tests for the navigation shortcuts.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 5,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 7200,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 127,
+          "kind": "pull",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Done",
+            "Sprint": "Summer sprint"
+          }
+        }
+      },
+      {
+        "id": "fiction-128",
+        "key": "ORBIT-128",
+        "source": "jira",
+        "summary": "Review the reminder delivery window",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "User Story",
+        "projectKey": "ORBIT",
+        "projectName": "Orbit Web",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-29T09:30:00.000Z",
+        "updated": "2026-06-09T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-16T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Review the reminder delivery window.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 8,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 10800
+      },
+      {
+        "id": "fiction-129",
+        "key": "CEDAR-129",
+        "source": "ado",
+        "summary": "Complete the team settings layout",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "High",
+        "type": "Task",
+        "projectKey": "CEDAR",
+        "projectName": "Cedar Mobile",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-28T09:30:00.000Z",
+        "updated": "2026-06-17T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-15T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Complete the team settings layout.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 2,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 14400,
+        "ado": {
+          "org": "folio-demo",
+          "project": "Cedar Mobile",
+          "id": 129,
+          "url": "https://dev.azure.com/folio-demo/Cedar%20Mobile/_workitems/edit/129",
+          "iteration": "Summer sprint",
+          "area": "Cedar Mobile"
+        }
+      },
+      {
+        "id": "fiction-130",
+        "key": "beacon#130",
+        "source": "github",
+        "summary": "Verify the project status summary",
+        "status": "Done",
+        "statusId": "Done",
+        "statusCategory": "done",
+        "priority": "Medium",
+        "type": "Task",
+        "projectKey": "BEACON",
+        "projectName": "Beacon Platform",
+        "assignee": "Sam Rivera",
+        "reporter": "Jordan Avery",
+        "labels": [
+          "release-ready"
+        ],
+        "created": "2026-05-27T09:30:00.000Z",
+        "updated": "2026-06-16T09:30:00.000Z",
+        "due": "2026-06-15",
+        "resolved": "2026-06-14T09:30:00.000Z",
+        "inSprint": true,
+        "parentKey": null,
+        "description": "Fictional product demonstration item.\n\nGoal: Verify the project status summary.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+        "descriptionComplete": true,
+        "components": [
+          "Experience"
+        ],
+        "versions": [
+          "Summer release"
+        ],
+        "resolution": "Done",
+        "storyPoints": 3,
+        "estimateSeconds": 28800,
+        "remainingSeconds": 0,
+        "spentSeconds": 18000,
+        "github": {
+          "owner": "folio-example-org",
+          "repo": "beacon-demo",
+          "number": 130,
+          "kind": "issue",
+          "projectNumber": 3,
+          "fields": {
+            "Status": "Done",
+            "Sprint": "Summer sprint"
+          }
+        }
+      }
+    ],
+    "workingDays": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "teamDaysOff": [],
+    "capacity": [
+      {
+        "name": "Jordan Avery",
+        "perDay": 6,
+        "daysOff": 0
+      },
+      {
+        "name": "Morgan Blake",
+        "perDay": 6,
+        "daysOff": 0
+      },
+      {
+        "name": "Riley Chen",
+        "perDay": 6,
+        "daysOff": 0
+      },
+      {
+        "name": "Sam Rivera",
+        "perDay": 6,
+        "daysOff": 0
+      },
+      {
+        "name": "Taylor Reed",
+        "perDay": 6,
+        "daysOff": 0
+      },
+      {
+        "name": "Casey Quinn",
+        "perDay": 6,
+        "daysOff": 0
+      }
+    ],
+    "previous": null
+  },
+  "hierarchy": [
+    {
+      "id": "epic-0",
+      "key": "DEMO-1",
+      "source": "jira",
+      "summary": "Deliver an accessible first-run experience",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "High",
+      "type": "Epic",
+      "projectKey": "DEMO",
+      "projectName": "Fictional delivery workspace",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "story-0-0",
+      "key": "DEMO-20",
+      "source": "jira",
+      "summary": "Make the welcome checklist keyboard accessible",
+      "status": "To do",
+      "statusId": "To do",
+      "statusCategory": "new",
+      "priority": "High",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-09T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-1",
+      "description": "Fictional product demonstration item.\n\nGoal: Make the welcome checklist keyboard accessible.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "task-0-0-0",
+      "key": "DEMO-100",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "To do",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-20",
+      "description": "Fictional product demonstration item.\n\nGoal: Complete the profile preferences page.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "task-0-0-1",
+      "key": "DEMO-101",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "To do",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-06-01T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-19",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-20",
+      "description": "Fictional product demonstration item.\n\nGoal: Complete the profile preferences page.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "story-0-1",
+      "key": "DEMO-21",
+      "source": "jira",
+      "summary": "Keep saved filters after the page reloads",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "User Story",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-1",
+      "description": "Fictional product demonstration item.\n\nGoal: Keep saved filters after the page reloads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "task-0-1-0",
+      "key": "DEMO-102",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": null,
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-20",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-21",
+      "description": "Fictional product demonstration item.\n\nGoal: Add an owner to unassigned follow-ups.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "task-0-1-1",
+      "key": "DEMO-103",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "In progress",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": null,
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-31T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-20",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-21",
+      "description": "Fictional product demonstration item.\n\nGoal: Add an owner to unassigned follow-ups.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "story-0-2",
+      "key": "DEMO-22",
+      "source": "jira",
+      "summary": "Clarify empty states in the activity feed",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Jordan Avery",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-17",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-1",
+      "description": "Fictional product demonstration item.\n\nGoal: Clarify empty states in the activity feed.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "task-0-2-0",
+      "key": "DEMO-104",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-22",
+      "description": "Fictional product demonstration item.\n\nGoal: Improve error messages for file uploads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 18000
+    },
+    {
+      "id": "task-0-2-1",
+      "key": "DEMO-105",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "In progress",
+      "statusCategory": "done",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Taylor Reed",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-30T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-22",
+      "description": "Fictional product demonstration item.\n\nGoal: Improve error messages for file uploads.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 18000
+    },
+    {
+      "id": "epic-1",
+      "key": "DEMO-2",
+      "source": "jira",
+      "summary": "Make team collaboration easier",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Epic",
+      "projectKey": "DEMO",
+      "projectName": "Fictional delivery workspace",
+      "assignee": "Morgan Blake",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-18",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": null,
+      "description": "Fictional product demonstration item.\n\nGoal: Add delivery status to the release checklist.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "story-1-0",
+      "key": "DEMO-30",
+      "source": "jira",
+      "summary": "Make invite links easier to understand",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "User Story",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-26T09:30:00.000Z",
+      "updated": "2026-06-15T09:30:00.000Z",
+      "due": "2026-06-21",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-2",
+      "description": "Fictional product demonstration item.\n\nGoal: Make invite links easier to understand.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 5,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 7200,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "task-1-0-0",
+      "key": "DEMO-120",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "Low",
+      "type": "Task",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-30",
+      "description": "Fictional product demonstration item.\n\nGoal: Keep the selected sprint when returning to the board.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "task-1-0-1",
+      "key": "DEMO-121",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "In review",
+      "statusCategory": "done",
+      "priority": "Low",
+      "type": "Task",
+      "projectKey": "ORBIT",
+      "projectName": "Orbit Web",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-29T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-30",
+      "description": "Fictional product demonstration item.\n\nGoal: Keep the selected sprint when returning to the board.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 18000,
+      "spentSeconds": 3600
+    },
+    {
+      "id": "story-1-1",
+      "key": "DEMO-31",
+      "source": "jira",
+      "summary": "Add timezone labels to scheduled reminders",
+      "status": "In review",
+      "statusId": "In review",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "User Story",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-25T09:30:00.000Z",
+      "updated": "2026-06-14T09:30:00.000Z",
+      "due": "2026-06-22",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-2",
+      "description": "Fictional product demonstration item.\n\nGoal: Add timezone labels to scheduled reminders.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 8,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 10800,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "task-1-1-0",
+      "key": "DEMO-122",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-28T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-31",
+      "description": "Fictional product demonstration item.\n\nGoal: Review focus states across all controls.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "task-1-1-1",
+      "key": "DEMO-123",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "Blocked",
+      "statusCategory": "done",
+      "priority": "High",
+      "type": "Task",
+      "projectKey": "CEDAR",
+      "projectName": "Cedar Mobile",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-28T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-31",
+      "description": "Fictional product demonstration item.\n\nGoal: Review focus states across all controls.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 21600,
+      "spentSeconds": 7200
+    },
+    {
+      "id": "story-1-2",
+      "key": "DEMO-32",
+      "source": "jira",
+      "summary": "Speed up the project search results",
+      "status": "Blocked",
+      "statusId": "Blocked",
+      "statusCategory": "indeterminate",
+      "priority": "High",
+      "type": "User Story",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Riley Chen",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "needs-review"
+      ],
+      "created": "2026-05-24T09:30:00.000Z",
+      "updated": "2026-06-17T09:30:00.000Z",
+      "due": "2026-06-15",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-2",
+      "description": "Fictional product demonstration item.\n\nGoal: Speed up the project search results.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 2,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 14400,
+      "spentSeconds": 14400
+    },
+    {
+      "id": "task-1-2-0",
+      "key": "DEMO-124",
+      "source": "jira",
+      "summary": "Implement and review the agreed change",
+      "status": "In progress",
+      "statusId": "In progress",
+      "statusCategory": "indeterminate",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-27T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-32",
+      "description": "Fictional product demonstration item.\n\nGoal: Summarize changes in the release notes.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 10800
+    },
+    {
+      "id": "task-1-2-1",
+      "key": "DEMO-125",
+      "source": "jira",
+      "summary": "Verify acceptance criteria",
+      "status": "Done",
+      "statusId": "In progress",
+      "statusCategory": "done",
+      "priority": "Medium",
+      "type": "Task",
+      "projectKey": "BEACON",
+      "projectName": "Beacon Platform",
+      "assignee": "Casey Quinn",
+      "reporter": "Jordan Avery",
+      "labels": [
+        "release-ready"
+      ],
+      "created": "2026-05-27T09:30:00.000Z",
+      "updated": "2026-06-16T09:30:00.000Z",
+      "due": "2026-06-16",
+      "resolved": null,
+      "inSprint": true,
+      "parentKey": "DEMO-32",
+      "description": "Fictional product demonstration item.\n\nGoal: Summarize changes in the release notes.\n\nAcceptance criteria\n• The behavior is clear on desktop and mobile.\n• Keyboard navigation works throughout the flow.\n• The agreed checks pass before review.\n\nNext step: confirm the expected outcome with the team.",
+      "descriptionComplete": true,
+      "components": [
+        "Experience"
+      ],
+      "versions": [
+        "Summer release"
+      ],
+      "resolution": null,
+      "storyPoints": 3,
+      "estimateSeconds": 28800,
+      "remainingSeconds": 25200,
+      "spentSeconds": 10800
+    }
+  ],
+  "people": [
+    "Jordan Avery",
+    "Morgan Blake",
+    "Riley Chen",
+    "Sam Rivera",
+    "Taylor Reed",
+    "Casey Quinn"
+  ]
+}

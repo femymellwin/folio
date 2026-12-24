@@ -1,0 +1,24 @@
+services:
+  folio:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      FOLIO_DATA_DIR: /data
+      FOLIO_KEY_FILE: /run/secrets/folio_key
+      FOLIO_ORIGIN: ${FOLIO_ORIGIN:-https://folio.example.com}
+      FOLIO_TRUST_PROXY: "1"
+      NEXT_TELEMETRY_DISABLED: "1"
+    volumes:
+      - folio_data:/data
+    secrets:
+      - folio_key
+    restart: unless-stopped
+    init: true
+    security_opt:
+      - no-new-privileges:true
+secrets:
+  folio_key:
+    file: ./secrets/folio.key
+volumes:
+  folio_data:

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /folio/
+Disallow: /folio/demo.html
+Sitemap: https://femymellwin.github.io/folio/sitemap.xml

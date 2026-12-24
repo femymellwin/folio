@@ -1,0 +1,52 @@
+{
+  "product": "Folio",
+  "fictional": true,
+  "networkAccess": false,
+  "recommendedViewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "asOf": "2026-06-17T09:30:00.000Z",
+  "scenes": [
+    {
+      "file": "screens/01-overview.html",
+      "title": "Your personal focus, across sources",
+      "caption": "Bring Jira, Azure DevOps and GitHub work into one clear view."
+    },
+    {
+      "file": "screens/02-daily-scrum.html",
+      "title": "Daily scrum, one person at a time",
+      "caption": "See each person’s open-ticket count, blockers and next steps."
+    },
+    {
+      "file": "screens/03-work-board.html",
+      "title": "See the work moving",
+      "caption": "Review ownership, priorities and workflow without opening three tools."
+    },
+    {
+      "file": "screens/04-backlog.html",
+      "title": "Understand the bigger picture",
+      "caption": "Explore epics, stories and tasks with their delivery progress."
+    },
+    {
+      "file": "screens/05-focus.html",
+      "title": "Know what needs attention",
+      "caption": "Filter the ticket register by urgency, ownership and current status."
+    },
+    {
+      "file": "screens/06-issue-detail.html",
+      "title": "The context behind every ticket",
+      "caption": "Read the description, owner, acceptance criteria and discussion in place."
+    },
+    {
+      "file": "screens/07-source-setup.html",
+      "title": "Choose the tools you need",
+      "caption": "Use Jira only, Azure DevOps only, GitHub only—or a combination."
+    },
+    {
+      "file": "screens/08-role-profile.html",
+      "title": "A workspace for your role",
+      "caption": "Choose a contributor, scrum master, product owner or engineering manager view."
+    }
+  ]
+}

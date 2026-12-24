@@ -1,0 +1,20 @@
+name: Workflow improvement
+description: Explain a problem and a useful outcome.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which workflow is difficult today?
+      description: Use general or fictional examples, without confidential work details.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful result look like?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or a small first step

@@ -1,0 +1,16 @@
+Folio fictional static demo
+
+Status: Prepared for https://femymellwin.github.io/folio/.
+Intended repository: https://github.com/femymellwin/folio
+Intended Pages address: https://femymellwin.github.io/folio/
+Contact: support@fullecloud.com
+
+Only this folder is a static website. The connected application needs a persistent Node server, storage and a worker. Never publish local data stores, credentials, private caches or environment files.
+
+The Pages workflow publishes only this folder. The owner approved the custom license and initial publication. Keep releaseStatus approved for published builds and rebuild after changes. Other hosts can use --origin=https://YOUR-ACTUAL-HOST --base-path=/ or another valid project path.
+
+GitHub Pages ignores _headers. The HTML includes its own Content Security Policy; additional response headers require support from the selected host. The .nojekyll file avoids Jekyll processing on branch-based static deployments.
+
+Serve the demo over HTTP(S), not file://. No account, token or provider requests are needed for this fictional demo. No third-party analytics or sign-up form is installed. Email links open the visitor's mail client.
+
+The project model is source available with restricted free use; it is not represented as OSI open source. See the repository's adopted license after publication.

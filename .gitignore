@@ -1,0 +1,62 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.next*/
+/.next-ui-preview/
+/.next-build-check/
+/out/
+
+# production
+/build
+
+# local accounts and Jira keys
+/data
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+/secrets/
+/artifacts/
+/folio-launch/00-start-here/
+/folio-launch/03-growth-and-outreach/
+/folio-launch/04-community-and-ownership/
+/folio-launch/05-downloads/
+/folio-launch/06-release-records/
+/folio-launch/README.md
+/.folio/
+/.folio-review-export.json
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

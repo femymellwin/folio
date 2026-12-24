@@ -1,0 +1,44 @@
+name: Fictional demo on GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - folio-launch/01-public-site/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.repository == 'femymellwin/folio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Require an owner-approved release
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          config = json.loads(Path('launch/site-config.json').read_text())
+          if config.get('releaseStatus') != 'approved':
+              raise SystemExit('Publication is held for owner review of the custom license.')
+          license_file = Path('LICENSE')
+          if not license_file.exists() or 'OWNER REVIEW DRAFT' in license_file.read_text():
+              raise SystemExit('An approved project license is required before publication.')
+          PY
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: folio-launch/01-public-site
+      - name: Deploy fictional demo
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

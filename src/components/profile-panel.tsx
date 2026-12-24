@@ -1,0 +1,20 @@
+"use client";
+import {useRef,useState} from "react";
+import {ROLE_DETAILS,WORKSPACE_ROLES,defaultWorkspaceProfile,type WorkspaceProfile} from "@/lib/workspace-profile";
+import {useRightPanel} from "./use-right-panel";
+import {UiIcon} from "./ui-icon";
+import {ProcessingIndicator} from "./processing-indicator";
+export function ProfilePanel({name,profile,saving,error,onSave,onClose}:{name:string;profile:WorkspaceProfile|null;saving:boolean;error:string;onSave:(next:WorkspaceProfile)=>Promise<void>;onClose:()=>void}){
+  const dialog=useRef<HTMLDialogElement>(null),close=useRef<HTMLButtonElement>(null);
+  const [draft,setDraft]=useState(profile??defaultWorkspaceProfile()),[localError,setLocalError]=useState("");
+  useRightPanel(dialog,close);
+  async function save(){setLocalError("");try{await onSave(draft);onClose();}catch(cause){setLocalError(cause instanceof Error?cause.message:"Could not save your profile.");}}
+  return <dialog ref={dialog} className="right-panel profile-panel" aria-labelledby="profile-title" onCancel={onClose} onClick={event=>{if(event.target===dialog.current&&!saving)onClose();}}>
+    <header className="panel-heading"><div><span className="panel-eyebrow">Your workspace</span><h2 id="profile-title">Make Folio work for you</h2><p>{name} · Choose how you work.</p></div><button ref={close} className="icon-button" type="button" aria-label="Close profile" onClick={onClose}>×</button></header>
+    <div className="profile-panel-body"><fieldset className="profile-roles"><legend>What’s your role?</legend>{WORKSPACE_ROLES.map(role=><label key={role} className={"profile-role role-"+role+(draft.role===role?" is-selected":"")}><input type="radio" name="workspace-role" value={role} checked={draft.role===role} onChange={()=>setDraft(value=>({...value,role}))}/><span className="profile-role-symbol"><UiIcon name={role==="contributor"?"check":role==="scrum-master"?"board":role==="product-owner"?"flag":"people"}/></span><span><strong>{ROLE_DETAILS[role].label}</strong><small>{ROLE_DETAILS[role].focus}</small></span></label>)}</fieldset>
+    {draft.role==="contributor"&&draft.context&&<p className="profile-scope-note">This board is saved for team roles. Choose Scrum Master, Product Owner or Engineering Manager above to use it on your dashboard.</p>}
+    {draft.role!=="contributor"&&<section className="profile-team-settings"><h3>Team dashboard scope</h3><p>Open a board or sprint and choose <strong>Use on dashboard</strong>. Folio reads that scope on your Overview, with coverage shown beside the totals.</p>{draft.context?<div className="profile-saved-context"><UiIcon name="board"/><span><strong>{draft.context.name}</strong><small>{draft.context.source==="ado"?"Azure DevOps":draft.context.source==="github"?"GitHub":"Jira"}</small></span><button className="text-action" type="button" onClick={()=>setDraft(value=>({...value,context:null}))}>Remove</button></div>:<p className="profile-scope-note">No team scope pinned. You’ll see a role-focused view of your personal open work until you choose one.</p>}{draft.role==="scrum-master"&&<label className="profile-wip">Work-in-progress attention threshold<input className="ui-input" type="number" min={1} max={100} value={draft.wipLimit} onChange={event=>setDraft(value=>({...value,wipLimit:Number(event.target.value)}))}/><small>A reminder for this dashboard, independent of your board’s configured limits.</small></label>}</section>}
+    <p className="profile-permissions"><UiIcon name="check" size={16}/>Your profile changes the view. Connected tools remain read-only.</p>{(localError||error)&&<p className="inline-error" role="alert">{localError||error}</p>}</div>
+    <footer className="panel-footer"><span>{profile?"Save changes to your Folio profile":"Choose a role to personalize your Overview"}</span><button className="primary-button" type="button" disabled={saving||!Number.isInteger(draft.wipLimit)||draft.wipLimit<1||draft.wipLimit>100} onClick={save}>{saving?<ProcessingIndicator compact>Saving profile…</ProcessingIndicator>:<>Save profile<UiIcon name="check" size={16}/></>}</button></footer>
+  </dialog>;
+}

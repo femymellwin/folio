@@ -1,0 +1,82 @@
+[
+  {
+    "file": "screens/00-intro.html",
+    "title": "Meet Folio",
+    "caption": "Your work, clearly.",
+    "duration": 3,
+    "start": 0,
+    "end": 3
+  },
+  {
+    "file": "screens/01-overview.html",
+    "title": "Your personal focus, across sources",
+    "caption": "Bring Jira, Azure DevOps and GitHub work into one clear view.",
+    "duration": 7,
+    "start": 3,
+    "end": 10
+  },
+  {
+    "file": "screens/02-daily-scrum.html",
+    "title": "Daily scrum, one person at a time",
+    "caption": "See each person’s open-ticket count, blockers and next steps.",
+    "duration": 8,
+    "start": 10,
+    "end": 18
+  },
+  {
+    "file": "screens/03-work-board.html",
+    "title": "See the work moving",
+    "caption": "Review ownership, priorities and workflow without opening three tools.",
+    "duration": 6,
+    "start": 18,
+    "end": 24
+  },
+  {
+    "file": "screens/04-backlog.html",
+    "title": "Understand the bigger picture",
+    "caption": "Explore epics, stories and tasks with their delivery progress.",
+    "duration": 6,
+    "start": 24,
+    "end": 30
+  },
+  {
+    "file": "screens/05-focus.html",
+    "title": "Know what needs attention",
+    "caption": "Filter the ticket register by urgency, ownership and current status.",
+    "duration": 6,
+    "start": 30,
+    "end": 36
+  },
+  {
+    "file": "screens/06-issue-detail.html",
+    "title": "The context behind every ticket",
+    "caption": "Read the description, owner, acceptance criteria and discussion in place.",
+    "duration": 8,
+    "start": 36,
+    "end": 44
+  },
+  {
+    "file": "screens/07-source-setup.html",
+    "title": "Choose the tools you need",
+    "caption": "Use Jira only, Azure DevOps only, GitHub only—or a combination.",
+    "duration": 7,
+    "start": 44,
+    "end": 51
+  },
+  {
+    "file": "screens/08-role-profile.html",
+    "title": "A workspace for your role",
+    "caption": "Choose a contributor, scrum master, product owner or engineering manager view.",
+    "duration": 6,
+    "start": 51,
+    "end": 57
+  },
+  {
+    "file": "screens/09-closing.html",
+    "title": "Folio",
+    "caption": "Less switching. More clarity.",
+    "duration": 3,
+    "start": 57,
+    "end": 60
+  }
+]

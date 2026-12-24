@@ -1,0 +1,16 @@
+node_modules
+.next*
+.git
+.env*
+data
+secrets
+*.log
+*.tsbuildinfo
+.codex
+.agents
+artifacts
+folio-launch/00-start-here
+folio-launch/03-growth-and-outreach
+folio-launch/04-community-and-ownership
+folio-launch/05-downloads
+folio-launch/06-release-records
