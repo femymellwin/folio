@@ -20,6 +20,7 @@ Folio is a self-hosted application: the connected workspace runs on your Node.js
 ## Contents
 
 - [What Folio does](#what-folio-does)
+- [Screenshots with fictional data](#screenshots-with-fictional-data)
 - [Choose how to explore](#choose-how-to-explore)
 - [Quick start](#quick-start)
 - [Your first connected workspace](#your-first-connected-workspace)
@@ -54,6 +55,36 @@ Folio is a self-hosted application: the connected workspace runs on your Node.js
 **Provider integrations are read-only.** Folio does not create, assign, edit, comment on or transition source tickets. Open the original provider to make changes. Connection settings, saved views, review marks and synced copies are Folio's own data.
 
 Counts describe the loaded scope. A role choice changes the workspace perspective; it does not grant provider permissions. Missing capacity, unavailable fields, restricted records and incomplete history remain visible as limitations rather than invented values.
+
+## Screenshots with fictional data
+
+These screenshots show Folio UI components rendered with the committed fictional demo fixtures and the current color refresh. Every person, organization, ticket and count is illustrative. No connected account, provider cache or private work data was used.
+
+### Personal overview
+
+Review open work, attention signals, deadlines and the tickets behind each chart.
+
+![Folio overview with fictional open-work totals, status distribution and attention charts](docs/screenshots/overview.png)
+
+### Daily scrum
+
+Review people and their open tickets, focus the discussion, and track the current review session.
+
+![Folio daily scrum with fictional Team Horizon people, discussion lenses and open tickets](docs/screenshots/daily-scrum.png)
+
+### Work board
+
+Explore the same fictional sprint work by workflow state, with visible ownership and blockers.
+
+![Folio work board populated with fictional tasks and workflow states](docs/screenshots/work-board.png)
+
+### Ticket details
+
+Read a ticket beside its workspace without losing the surrounding context.
+
+![Folio ticket reader showing fictional ORBIT-101 and its description, priority and ownership](docs/screenshots/ticket-details.png)
+
+These are static product scenes, not evidence of a live provider connection. See [screenshot provenance and regeneration](docs/screenshots/README.md).
 
 ## Choose how to explore
 

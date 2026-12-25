@@ -10,7 +10,8 @@
     "lint": "eslint",
     "test": "node --experimental-strip-types --test src/lib/*.test.ts",
     "sync-worker": "node --experimental-strip-types scripts/sync-worker.ts",
-    "audit:jira": "node --experimental-strip-types scripts/audit-jira.ts"
+    "audit:jira": "node --experimental-strip-types scripts/audit-jira.ts",
+    "screenshots:readme": "node scripts/capture-readme-screenshots.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
@@ -25,6 +26,7 @@
     "esbuild": "^0.28.2",
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
+    "playwright": "1.66.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },
