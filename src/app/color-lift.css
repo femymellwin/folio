@@ -1,0 +1,59 @@
+/* Folio local color refresh. Decorative colors follow the saved Style collection. */
+:root {
+  --folio-color-edge: color-mix(in srgb,var(--signature-1) 23%,white);
+  --folio-color-wash: color-mix(in srgb,var(--signature-1) 5%,white);
+  --folio-color-mint: color-mix(in srgb,var(--signature-2) 10%,white);
+  --folio-color-peach: color-mix(in srgb,var(--signature-3) 13%,white);
+}
+.app-shell.console-workspace,.console-workspace .app-main {
+  background:linear-gradient(135deg,var(--folio-color-wash),#f8fafc 55%,color-mix(in srgb,var(--signature-2) 4%,white));
+}
+.app-shell.console-workspace .app-sidebar {
+  background:linear-gradient(180deg,color-mix(in srgb,var(--signature-1) 9%,white),#fbfbfe 55%,var(--folio-color-mint));
+  border-right:1px solid var(--folio-color-edge);
+}
+.console-workspace .sidebar-brand { border-bottom:1px solid var(--folio-color-edge); }
+.console-workspace .brand-mark { background:linear-gradient(135deg,var(--action),var(--signature-2));color:#fff;box-shadow:0 4px 12px color-mix(in srgb,var(--signature-1) 20%,transparent); }
+.console-workspace .workspace-switch { background:#ffffffc9;border-color:var(--folio-color-edge); }
+.console-workspace .workspace-avatar { background:var(--action-soft);color:var(--action); }
+.app-shell.console-workspace .app-sidebar .sidebar-link[aria-current=page] {
+  background:linear-gradient(100deg,color-mix(in srgb,var(--signature-1) 20%,white),color-mix(in srgb,var(--signature-2) 10%,white));
+  color:var(--action);border-color:var(--folio-color-edge);box-shadow:inset 3px 0 var(--action);
+}
+.app-shell.console-workspace .app-sidebar .sidebar-link:not([aria-current=page]):hover { background:color-mix(in srgb,var(--signature-1) 10%,white); }
+.console-workspace .nav-group-label { color:color-mix(in srgb,var(--action) 65%,#475569); }
+.console-workspace .sidebar-link > svg { color:var(--action); }
+.console-workspace .nav-count { background:color-mix(in srgb,var(--signature-1) 15%,white);color:var(--action); }
+.console-workspace .workspace-header { background:#fff;box-shadow:inset 0 3px var(--signature-1);border-bottom-color:var(--folio-color-edge); }
+.console-workspace .appearance-trigger { background:var(--action-soft);color:var(--action);border:1px solid var(--folio-color-edge);border-radius:8px;padding-inline:10px; }
+.console-workspace .header-avatar { background:var(--folio-color-peach);color:#6b4427; }
+/* A modest color band gives every page a clear starting point. */
+.console-workspace.app-shell .page-heading {
+  background:linear-gradient(105deg,color-mix(in srgb,var(--signature-1) 10%,white),#fff 60%,var(--folio-color-mint));
+  border:1px solid var(--folio-color-edge);border-left:4px solid var(--signature-1);border-radius:12px;padding:14px 17px;margin-bottom:16px;
+}
+.console-workspace .primary-button { box-shadow:0 3px 9px color-mix(in srgb,var(--action) 18%,transparent); }
+/* Work summaries use stable semantic colors, independent of decorative palettes. */
+.console-workspace.app-shell .workspace-metric { --metric-accent:var(--action);--metric-tint:var(--action-soft);background:linear-gradient(115deg,var(--metric-tint),white 90%);border:1px solid color-mix(in srgb,var(--metric-accent) 23%,white);border-top:3px solid var(--metric-accent);border-radius:11px;box-shadow:0 3px 10px #24304a05; }
+.console-workspace.app-shell .workspace-metric.metric-active { --metric-accent:#167a83;--metric-tint:#eaf7f7; }
+.console-workspace.app-shell .workspace-metric.metric-due { --metric-accent:#93600e;--metric-tint:#fff6e3; }
+.console-workspace.app-shell .workspace-metric.metric-attention,.console-workspace.app-shell .workspace-metric.metric-blocked,.console-workspace.app-shell .workspace-metric.metric-overdue { --metric-accent:#b33e61;--metric-tint:#fff0f4; }
+.console-workspace.app-shell .workspace-metric > strong { color:var(--metric-accent); }
+.console-workspace.app-shell .workspace-metric > span { color:#475569; }
+.console-workspace.app-shell .workspace-metric > span i { background:var(--metric-accent);width:7px;height:7px; }
+.console-workspace.app-shell .workspace-metric:hover { border-color:var(--metric-accent); }
+.console-workspace.app-shell .workspace-metric[aria-pressed=true] { background:var(--metric-tint);box-shadow:0 0 0 2px color-mix(in srgb,var(--metric-accent) 22%,transparent);border-color:var(--metric-accent); }
+.console-workspace .context-panel { border-color:var(--folio-color-edge);border-radius:11px; }
+.console-workspace .context-panel > header { background:var(--folio-color-wash);border-bottom:1px solid var(--folio-color-edge); }
+.console-workspace .context-panel:nth-child(2) > header { background:var(--folio-color-mint); }
+.console-workspace .context-panel:nth-child(3) > header { background:var(--folio-color-peach); }
+.console-workspace .context-panel h2 { color:#34445f; }
+.console-workspace .focus-table thead th { background:var(--folio-color-wash);color:#4c526c;border-bottom-color:var(--folio-color-edge); }
+.console-workspace .focus-table tbody tr:hover td { background:color-mix(in srgb,var(--signature-1) 4%,white); }
+.console-workspace .focus-item-title:hover { color:var(--action); }
+.console-workspace .work-panel-footer { background:var(--folio-color-wash); }
+.console-workspace .operations-dashboard-tabs button[aria-selected=true],.console-workspace .operations-dashboard-tabs button[aria-pressed=true] { background:var(--action-soft);color:var(--action);border-color:var(--folio-color-edge); }
+.appearance-dialog > header,.appearance-dialog > footer,.page-details-panel .panel-heading,.ticket-detail-panel .panel-heading { background:var(--folio-color-wash);border-color:var(--folio-color-edge); }
+.appearance-collection.is-chosen { background:var(--action-soft);border-color:var(--action); }
+@media(max-width:650px) { .console-workspace.app-shell .page-heading { padding:12px;border-radius:9px; }.console-workspace.app-shell .workspace-metric { border-radius:9px; } }
+@media(prefers-reduced-motion:no-preference) { .console-workspace.app-shell .workspace-metric,.console-workspace .sidebar-link { transition:background-color .15s,border-color .15s,box-shadow .15s; } }

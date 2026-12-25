@@ -13,6 +13,7 @@ import "./scrum.css";
 import "./analytics.css";
 import "./source-workspace.css";
 import "./page-density.css";
+import "./color-lift.css";
 
 const consoleText = localFont({src:"./fonts/roboto-latin.woff2",variable:"--font-folio",weight:"400 800",display:"optional",preload:true,adjustFontFallback:"Arial"});
 
